@@ -26,7 +26,7 @@ layout: default
 
   <section id="photos">
     <div class="photos-head"><h2>Photos</h2><a class="btn ghost" href="#photos" data-open-gallery>Browse <span data-shown>all {{ site.data.photos.size }}</span> photos</a></div>
-    {% assign all_tags = site.data.photos | map: "tags" | join: "," | split: "," | uniq | sort %}
+    {% assign all_tags = site.data.photos | map: "tags" | compact | join: "," | split: "," | uniq | sort %}
     <div class="filters" role="group" aria-label="Show photos">
       <button class="chip on" data-tag="" aria-pressed="true">All <span>{{ site.data.photos.size }}</span></button>
       {% for t in all_tags %}{% assign n = site.data.photos | where_exp: "p", "p.tags contains t" | size %}
