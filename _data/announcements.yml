@@ -6,3 +6,5 @@
   when: "Wednesday, December 23 · 3:00 pm ET"
   where: "Moreland Funeral Home, Westerville, Ohio"
   map: "https://www.google.com/maps/search/?api=1&query=Moreland+Funeral+Home+Westerville+Ohio"
+  details: "https://morelandfuneralhome.com/obituary/martha-mj-lindeman-phd/"
+  details_label: "Service details and obituary"

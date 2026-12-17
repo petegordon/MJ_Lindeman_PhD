@@ -23,6 +23,7 @@ layout: default
     <h2>{{ n.title }}</h2>
     <p class="when">{{ n.when }}</p>
     <p class="where"><a href="{{ n.map }}" rel="noopener">{{ n.where }}</a></p>
+    {% if n.details %}<p class="details"><a class="btn" href="{{ n.details }}" rel="noopener">{{ n.details_label | default: "Details" }}</a></p>{% endif %}
   </aside>
   {% endfor %}
   <section id="idt" class="idt">

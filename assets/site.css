@@ -116,3 +116,4 @@ dialog.single .nav { display: none; }
 .announce h2 { margin: .2rem 0 .8rem; }
 .announce .when { font-size: 1.25rem; font-weight: 600; margin: 0 0 .3rem; }
 .announce .where { margin: 0; }
+.announce .details { margin: 1.2rem 0 0; }
