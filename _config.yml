@@ -4,6 +4,7 @@ url: "https://mj.petegordon.com"
 baseurl: ""
 repository: petegordon/MJ_Lindeman_PhD
 linkedin: "https://www.linkedin.com/in/marthalindeman"
+default_photo_tag: MJ   # the gallery opens on photos with this tag
 markdown: kramdown
 collections:
   comments:

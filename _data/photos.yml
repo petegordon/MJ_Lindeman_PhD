@@ -1,14 +1,17 @@
 # One entry per photo. Put the full image in images/ and an 800px version in images/thumbs/.
 - id: columbus-skyline-night
   file: columbus-skyline-night.jpg
+  tags: [MJ]
   alt: "MJ smiling at a lit railing at night, with the Columbus skyline and LeVeque Tower glowing behind her."
   caption: "Columbus skyline at night"
 - id: library-chaise-arms-crossed
   file: library-chaise-arms-crossed.jpg
+  tags: [MJ]
   alt: "MJ smiling with arms crossed on a black tufted leather chaise, surrounded by bookshelves in a blue-walled room."
   caption: "Arms crossed on the chaise, among the books"
 - id: library-chaise-feet-up
   file: library-chaise-feet-up.jpg
+  tags: [MJ]
   alt: "MJ laughing with her knees up on the black leather chaise, a marble fireplace and a mantel full of books behind her."
   caption: "Feet up in the library"
 - id: grandchild-kitchen-hug

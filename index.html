@@ -33,17 +33,19 @@ layout: default
   </section>
 
   <section id="photos">
-    <div class="photos-head"><h2>Photos</h2><a class="btn ghost" href="#photos" data-open-gallery>Browse <span data-shown>all {{ site.data.photos.size }}</span> photos</a></div>
+    {% assign default_tag = site.default_photo_tag %}
+    {% assign default_n = site.data.photos | where_exp: "p", "p.tags contains default_tag" | size %}
+    <div class="photos-head"><h2>Photos</h2><a class="btn ghost" href="#photos" data-open-gallery>Browse <span data-shown>{{ default_n }} {{ default_tag }}</span> photos</a></div>
     {% assign all_tags = site.data.photos | map: "tags" | compact | join: "," | split: "," | uniq | sort %}
     <div class="filters" role="group" aria-label="Show photos">
-      <button class="chip on" data-tag="" aria-pressed="true">All <span>{{ site.data.photos.size }}</span></button>
-      {% for t in all_tags %}{% assign n = site.data.photos | where_exp: "p", "p.tags contains t" | size %}
-      <button class="chip" data-tag="{{ t }}" aria-pressed="false">{{ t | capitalize }} <span>{{ n }}</span></button>
+      {% for t in all_tags %}{% assign n = site.data.photos | where_exp: "p", "p.tags contains t" | size %}{% assign first = t | slice: 0 | upcase %}{% assign rest = t | slice: 1, 99 %}
+      <button class="chip{% if t == default_tag %} on{% endif %}" data-tag="{{ t }}" aria-pressed="{% if t == default_tag %}true{% else %}false{% endif %}">{{ first }}{{ rest }} <span>{{ n }}</span></button>
       {% endfor %}
+      <button class="chip" data-tag="" aria-pressed="false">All <span>{{ site.data.photos.size }}</span></button>
     </div>
     <div class="gallery">
       {% for p in site.data.photos %}
-      <figure data-tags="{{ p.tags | join: ' ' }}">
+      <figure data-tags="{{ p.tags | join: ' ' }}"{% unless p.tags contains default_tag %} hidden{% endunless %}>
         <a href="{{ '/images/' | append: p.file | relative_url }}" data-full="{{ '/images/' | append: p.file | relative_url }}" data-caption="{{ p.caption }}">
           <img loading="lazy" src="{{ '/images/thumbs/' | append: p.file | relative_url }}" alt="{{ p.alt }}">
         </a>
