@@ -1,0 +1,17 @@
+title: "MJ Lindeman, PhD"
+description: "Photos and notes from friends, family and colleagues of MJ Lindeman, PhD."
+url: "https://mj.petegordon.com"
+baseurl: ""
+repository: petegordon/MJ_Lindeman_PhD
+linkedin: "https://www.linkedin.com/in/marthalindeman"
+markdown: kramdown
+collections:
+  comments:
+    output: false
+    sort_by: date
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - scripts
+  - package.json
+  - node_modules

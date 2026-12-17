@@ -1,0 +1,25 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check comment files
+        run: node scripts/check-comments.mjs
+      - name: Pull requests from forks may only add comments and photos
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository
+        run: |
+          bad=$(git diff --name-only --diff-filter=ACMRD "origin/${{ github.base_ref }}...HEAD" \
+            | grep -v -E '^(_comments/[^/]+\.md|images/[^/]+\.(jpe?g|png|webp)|images/thumbs/[^/]+\.(jpe?g|png|webp)|_data/photos\.yml)$' || true)
+          if [ -n "$bad" ]; then echo "These files can't be changed in a comment pull request:"; echo "$bad"; exit 1; fi

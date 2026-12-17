@@ -1,0 +1,68 @@
+---
+layout: default
+---
+{% assign hero = site.data.photos[0] %}
+{% assign comments = site.comments | sort: "date" | reverse %}
+<header class="hero">
+  <img class="hero-img" src="{{ '/images/' | append: hero.file | relative_url }}" alt="{{ hero.alt }}">
+  <div class="hero-shade"></div>
+  <div class="hero-text">
+    <h1>MJ Lindeman, <span>PhD</span></h1>
+    <nav class="hero-links">
+      <a class="btn" href="#idt">Interval Dynamics Theory</a>
+      <a class="btn ghost" href="{{ site.linkedin }}" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="#comments">Leave a note</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="idt" class="idt">
+    <p class="eyebrow">Coming soon</p>
+    <h2>Interval Dynamics Theory <span class="abbr">(IDT)</span></h2>
+    <p>Her work on Interval Dynamics Theory will be published here. Check back soon.</p>
+    <span class="btn disabled" aria-disabled="true">IDT · coming soon</span>
+  </section>
+
+  <section id="photos">
+    <h2>Photos</h2>
+    <div class="gallery">
+      {% for p in site.data.photos %}
+      <figure>
+        <a href="{{ '/images/' | append: p.file | relative_url }}" data-full="{{ '/images/' | append: p.file | relative_url }}" data-caption="{{ p.caption }}">
+          <img loading="lazy" src="{{ '/images/thumbs/' | append: p.file | relative_url }}" alt="{{ p.alt }}">
+        </a>
+        <figcaption>{{ p.caption }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section id="comments">
+    <h2>Notes from friends <span class="count">{{ comments.size }}</span></h2>
+    <ol class="comments">
+      {% for c in comments %}
+      <li class="comment">
+        <img class="avatar" src="https://github.com/{{ c.github | url_encode }}.png?size=96" alt="" width="48" height="48" loading="lazy">
+        <div>
+          <p class="who"><a href="https://github.com/{{ c.github | url_encode }}" rel="nofollow noopener">{{ c.name | xml_escape }}</a>
+            <time datetime="{{ c.date | date: '%Y-%m-%d' }}">{{ c.date | date: "%B %-d, %Y" }}</time>
+            {% if c.photo %}{% assign ph = site.data.photos | where: "id", c.photo | first %}{% if ph %}<span class="tag">on “{{ ph.caption }}”</span>{% endif %}{% endif %}
+          </p>
+          <p class="body">{{ c.content | strip | xml_escape | newline_to_br }}</p>
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+
+    <div class="how">
+      <h3>Add your note</h3>
+      <ol>
+        <li><a href="https://github.com/{{ site.repository }}/new/main/_comments?filename={{ 'now' | date: '%Y-%m-%d' }}-your-github-name.md&value=---%0Aname%3A%20Your%20Name%0Agithub%3A%20your-github-name%0Adate%3A%20{{ 'now' | date: '%Y-%m-%d' }}%0A---%0AYour%20note%20here." rel="noopener">Open a new comment on GitHub</a>. GitHub makes a fork for you.</li>
+        <li>Fill in your name and GitHub name, write your note, and choose <strong>Propose changes</strong>.</li>
+        <li>Open the pull request. Your note shows up here once it's merged.</li>
+      </ol>
+      <p class="small">Want to add a photo? See <a href="https://github.com/{{ site.repository }}/blob/main/CONTRIBUTING.md">how to contribute</a>.</p>
+    </div>
+  </section>
+</main>

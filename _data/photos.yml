@@ -1,0 +1,5 @@
+# One entry per photo. Put the full image in images/ and an 800px version in images/thumbs/.
+- id: columbus-skyline-night
+  file: columbus-skyline-night.jpg
+  alt: "MJ smiling at a lit railing at night, with the Columbus skyline and LeVeque Tower glowing behind her."
+  caption: "Columbus skyline at night"

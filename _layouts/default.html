@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <meta property="og:title" content="{{ site.title }}">
+  <meta property="og:description" content="{{ site.description }}">
+  <meta property="og:image" content="{{ site.url }}/images/{{ site.data.photos[0].file }}">
+  <meta name="theme-color" content="#0d1424">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  {{ content }}
+  <footer class="footer">
+    <p>Comments and photos come from friends by pull request on
+      <a href="https://github.com/{{ site.repository }}">GitHub</a>.</p>
+  </footer>
+  <dialog id="lightbox" aria-label="Photo">
+    <button class="close" aria-label="Close" onclick="this.closest('dialog').close()">×</button>
+    <img alt="">
+    <p class="lb-caption"></p>
+  </dialog>
+  <script>
+    const lb = document.getElementById('lightbox');
+    document.querySelectorAll('[data-full]').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      lb.querySelector('img').src = a.dataset.full;
+      lb.querySelector('img').alt = a.querySelector('img').alt;
+      lb.querySelector('.lb-caption').textContent = a.dataset.caption || '';
+      lb.showModal();
+    }));
+    lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
+  </script>
+</body>
+</html>
