@@ -1,5 +1,5 @@
 // Checks every file in _comments/ (run by CI on each pull request).
-// A comment is YYYY-MM-DD-github-name.md with front matter name, github, date and an optional photo id.
+// A comment is YYYY-MM-DD-github-name.txt with front matter name, github, date and an optional photo id.
 import { readdirSync, readFileSync } from 'node:fs';
 
 const errors = [];
@@ -7,7 +7,7 @@ const photoIds = new Set([...readFileSync('_data/photos.yml', 'utf8').matchAll(/
 
 for (const f of readdirSync('_comments')) {
   const where = `_comments/${f}`;
-  if (!/^\d{4}-\d{2}-\d{2}-[A-Za-z0-9-]+\.md$/.test(f)) { errors.push(`${where}: name it YYYY-MM-DD-your-github-name.md`); continue; }
+  if (!/^\d{4}-\d{2}-\d{2}-[A-Za-z0-9-]+\.txt$/.test(f)) { errors.push(`${where}: name it YYYY-MM-DD-your-github-name.txt`); continue; }
   const text = readFileSync(where, 'utf8').replace(/\r\n/g, '\n');
   const m = text.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!m) { errors.push(`${where}: start with --- front matter --- then your note`); continue; }

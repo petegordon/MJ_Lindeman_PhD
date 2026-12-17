@@ -5,10 +5,10 @@ Notes on [mj.petegordon.com](https://mj.petegordon.com) are files in this reposi
 ## The quick way (in the browser)
 
 1. Open [a new file in `_comments/`](https://github.com/petegordon/MJ_Lindeman_PhD/new/main/_comments). GitHub forks the repository for you.
-2. Name the file `YYYY-MM-DD-your-github-name.md`, for example `2026-12-20-octocat.md`.
+2. Name the file `YYYY-MM-DD-your-github-name.txt`, for example `2026-12-20-octocat.txt`.
 3. Paste this and fill it in:
 
-   ```markdown
+   ```text
    ---
    name: Your Name
    github: your-github-name
