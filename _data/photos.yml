@@ -17,7 +17,7 @@
 - id: grandchild-kitchen-hug
   file: grandchild-kitchen-hug.jpg
   tags: [grandchildren]
-  alt: "MJ in a purple cardigan and black turtleneck, cheek to cheek with her granddaughter in a pink sweater, in a kitchen with oak cabinets."
+  alt: "MJ in a purple cardigan and black turtleneck, cheek to cheek with her granddaughter."
   caption: "Cheek to cheek in the kitchen"
 - id: grandchild-couch-smiles
   file: grandchild-couch-smiles.jpg
@@ -32,15 +32,81 @@
 - id: grandchildren-couch-night
   file: grandchildren-couch-night.jpg
   tags: [grandchildren]
-  alt: "MJ in a purple sweater on a couch at night, between her young grandson in an orange hoodie and her granddaughter."
+  alt: "MJ in a purple sweater on a couch at night, between Blake and Rachel."
   caption: "Couch time, a few years back"
 - id: grandmothers-on-the-sofa
   file: grandmothers-on-the-sofa.jpg
   tags: [grandmothers]
-  alt: "MJ in a black turtleneck and a fellow grandmother in a navy cardigan, both in glasses, smiling side by side on a tan sofa."
+  alt: "MJ in a black turtleneck and Nanny in a navy cardigan, both in glasses, smiling side by side on a tan sofa."
   caption: "Two grandmothers on the sofa"
 - id: grandmothers-easter
   file: grandmothers-easter.jpg
   tags: [grandmothers]
-  alt: "MJ in a purple and teal floral blouse standing with a fellow grandmother outside a brick house, with Easter baskets on the porch behind them."
+  alt: "MJ in a purple and teal floral blouse standing with Nanny outside a brick house, with Easter baskets on the porch behind them."
   caption: "Two grandmothers at Easter"
+- id: family-christmas-eve
+  file: family-christmas-eve.HEIC
+  tags: [family]
+  alt: "Family selfie at Christmas Eve."
+  caption: "Christmas Eve with family"
+- id: family-photo-easter
+  file: family-photo-easter.jpg
+  tags: [family]
+  alt: "Timer photo of the whole family at Easter, including cousins and grandparents."
+  caption: "Family photo at Easter"
+- id: games-with-family
+  file: games-with-family.jpg
+  tags: [family]
+  alt: "Playing Wicked Wombat game with family."
+  caption: "Playing games with family"
+- id: grandchild-apple-picking
+  file: grandchild-apple-picking.jpg
+  tags: [grandchildren]
+  alt: "Selfie with Rachel during apple picking."
+  caption: "Selfie from apple picking"
+- id: grandchild-graduation
+  file: grandchild-graduation.HEIC
+  tags: [grandchildren]
+  alt: "Celebrating Rachel's high school graduation."
+  caption: "Graduation photo"
+- id: grandchild-portrait-thanksgiving
+  file: grandchild-portrait-thanksgiving.heic
+  tags: [grandchildren]
+  alt: "Smiling with Rachel on Thanksgiving."
+  caption: "Hugs on Thanksgiving"
+- id: grandchild-portrait
+  file: grandchild-portrait.JPG
+  tags: [grandchildren]
+  alt: "Posed and smiling in a black patterned scarf and white cable knit sweater with Rachel."
+  caption: "Portrait with grandchild"
+- id: grandchildren-living-room
+  file: grandchildren-living-room.heic
+  tags: [grandchildren]
+  alt: "Smiling with her grandchildren in the living room after Thanksgiving."
+  caption: "Smiling with her grandchildren"
+- id: grandparents-grandchildren-thanksgiving
+  file: grandparents-grandchildren-thanksgiving.JPG
+  tags: [grandchildren,family]
+  alt: "Portrait of grandparents and grandchildren on Thanksgiving."
+  caption: "Grandparents and grandchilren on Thanksgving"
+- id: laughing-with-family
+  file: laughing-with-family.JPG
+  tags: [grandchildren,family]
+  alt: "Portrait of grandparents and grandchildren on Thanksgiving laughing."
+  caption: "Laughing with family"
+- id: linkedin-headshot
+  file: linkedin-headshot.HEIC
+  tags: [MJ]
+  alt: "MJ in a light purple collared shirt and black blazer."
+  caption: "Headshot"
+- id: napping-thanksgiving
+  file: napping-thanksgiving.JPG
+  tags: [grandchildren]
+  alt: "Napping on the couch with her grandchildren on Thanksgiving."
+  caption: "Napping with her grandchildren"
+- id: thanksgiving-dinner
+  file: thanksgiving-dinner.heic
+  tags: [family]
+  alt: "Thanksgiving dinner with family"
+  caption: "Thanksgiving dinner"
+
