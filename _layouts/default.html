@@ -29,9 +29,19 @@
   </dialog>
   <script>
     const lb = document.getElementById('lightbox');
-    const links = [...document.querySelectorAll('[data-full]')];
+    const allLinks = [...document.querySelectorAll('[data-full]')];
+    let links = allLinks;
     const img = lb.querySelector('img');
     let at = 0;
+    document.querySelectorAll('.chip').forEach((chip) => chip.addEventListener('click', () => {
+      const tag = chip.dataset.tag;
+      document.querySelectorAll('.chip').forEach((c) => { c.classList.toggle('on', c === chip); c.setAttribute('aria-pressed', c === chip); });
+      document.querySelectorAll('.gallery figure').forEach((f) => { f.hidden = !!tag && !f.dataset.tags.split(' ').includes(tag); });
+      links = allLinks.filter((a) => !a.closest('figure').hidden);
+      const shown = document.querySelector('[data-shown]');
+      if (shown) shown.textContent = tag ? `${links.length} ${tag}` : `all ${links.length}`;
+      lb.classList.toggle('single', links.length < 2);
+    }));
     const show = (i) => {
       at = (i + links.length) % links.length;
       const a = links[at];
@@ -41,7 +51,7 @@
       new Image().src = links[(at + 1) % links.length].dataset.full;
     };
     lb.classList.toggle('single', links.length < 2);
-    links.forEach((a, i) => a.addEventListener('click', (e) => { e.preventDefault(); show(i); lb.showModal(); }));
+    allLinks.forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); show(links.indexOf(a)); lb.showModal(); }));
     document.querySelectorAll('[data-open-gallery]').forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); show(0); lb.showModal(); }));
     lb.querySelector('.prev').addEventListener('click', () => show(at - 1));
     lb.querySelector('.next').addEventListener('click', () => show(at + 1));

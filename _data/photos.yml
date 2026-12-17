@@ -11,3 +11,33 @@
   file: library-chaise-feet-up.jpg
   alt: "MJ laughing with her knees up on the black leather chaise, a marble fireplace and a mantel full of books behind her."
   caption: "Feet up in the library"
+- id: grandchild-kitchen-hug
+  file: grandchild-kitchen-hug.jpg
+  tags: [grandchildren]
+  alt: "MJ in a purple cardigan and black turtleneck, cheek to cheek with her granddaughter in a pink sweater, in a kitchen with oak cabinets."
+  caption: "Cheek to cheek in the kitchen"
+- id: grandchild-couch-smiles
+  file: grandchild-couch-smiles.jpg
+  tags: [grandchildren]
+  alt: "MJ in a grey cable-knit turtleneck sitting on a brown couch beside her smiling granddaughter in an Ohio State sweatshirt."
+  caption: "Big smiles on the couch"
+- id: grandchildren-purple-sweater
+  file: grandchildren-purple-sweater.jpg
+  tags: [grandchildren]
+  alt: "MJ in a purple cable-knit sweater with an M necklace, standing between her grandson and granddaughter in front of a framed snowy-tree print."
+  caption: "With both grandkids"
+- id: grandchildren-couch-night
+  file: grandchildren-couch-night.jpg
+  tags: [grandchildren]
+  alt: "MJ in a purple sweater on a couch at night, between her young grandson in an orange hoodie and her granddaughter."
+  caption: "Couch time, a few years back"
+- id: grandmothers-on-the-sofa
+  file: grandmothers-on-the-sofa.jpg
+  tags: [grandmothers]
+  alt: "MJ in a black turtleneck and a fellow grandmother in a navy cardigan, both in glasses, smiling side by side on a tan sofa."
+  caption: "Two grandmothers on the sofa"
+- id: grandmothers-easter
+  file: grandmothers-easter.jpg
+  tags: [grandmothers]
+  alt: "MJ in a purple and teal floral blouse standing with a fellow grandmother outside a brick house, with Easter baskets on the porch behind them."
+  caption: "Two grandmothers at Easter"

@@ -20,19 +20,26 @@ layout: default
   <section id="idt" class="idt">
     <p class="eyebrow">Coming soon</p>
     <h2>Interval Dynamics Theory <span class="abbr">(IDT)</span></h2>
-    <p>Her work on Interval Dynamics Theory will be published here. Check back soon.</p>
+    <p>Her work on Interval Dynamics Theory will be published soon.</p>
     <span class="btn disabled" aria-disabled="true">IDT · coming soon</span>
   </section>
 
   <section id="photos">
-    <div class="photos-head"><h2>Photos</h2><a class="btn ghost" href="#photos" data-open-gallery>Browse all {{ site.data.photos.size }} photos</a></div>
+    <div class="photos-head"><h2>Photos</h2><a class="btn ghost" href="#photos" data-open-gallery>Browse <span data-shown>all {{ site.data.photos.size }}</span> photos</a></div>
+    {% assign all_tags = site.data.photos | map: "tags" | join: "," | split: "," | uniq | sort %}
+    <div class="filters" role="group" aria-label="Show photos">
+      <button class="chip on" data-tag="" aria-pressed="true">All <span>{{ site.data.photos.size }}</span></button>
+      {% for t in all_tags %}{% assign n = site.data.photos | where_exp: "p", "p.tags contains t" | size %}
+      <button class="chip" data-tag="{{ t }}" aria-pressed="false">{{ t | capitalize }} <span>{{ n }}</span></button>
+      {% endfor %}
+    </div>
     <div class="gallery">
       {% for p in site.data.photos %}
-      <figure>
+      <figure data-tags="{{ p.tags | join: ' ' }}">
         <a href="{{ '/images/' | append: p.file | relative_url }}" data-full="{{ '/images/' | append: p.file | relative_url }}" data-caption="{{ p.caption }}">
           <img loading="lazy" src="{{ '/images/thumbs/' | append: p.file | relative_url }}" alt="{{ p.alt }}">
         </a>
-        <figcaption>{{ p.caption }}</figcaption>
+        <figcaption>{{ p.caption }}{% for t in p.tags %} <span class="tag-pill">{{ t }}</span>{% endfor %}</figcaption>
       </figure>
       {% endfor %}
     </div>
