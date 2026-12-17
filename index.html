@@ -25,7 +25,7 @@ layout: default
   </section>
 
   <section id="photos">
-    <h2>Photos</h2>
+    <div class="photos-head"><h2>Photos</h2><a class="btn ghost" href="#photos" data-open-gallery>Browse all {{ site.data.photos.size }} photos</a></div>
     <div class="gallery">
       {% for p in site.data.photos %}
       <figure>

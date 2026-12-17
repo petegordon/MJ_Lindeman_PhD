@@ -22,18 +22,40 @@
   </footer>
   <dialog id="lightbox" aria-label="Photo">
     <button class="close" aria-label="Close" onclick="this.closest('dialog').close()">×</button>
+    <button class="nav prev" aria-label="Previous photo">‹</button>
     <img alt="">
+    <button class="nav next" aria-label="Next photo">›</button>
     <p class="lb-caption"></p>
   </dialog>
   <script>
     const lb = document.getElementById('lightbox');
-    document.querySelectorAll('[data-full]').forEach((a) => a.addEventListener('click', (e) => {
-      e.preventDefault();
-      lb.querySelector('img').src = a.dataset.full;
-      lb.querySelector('img').alt = a.querySelector('img').alt;
-      lb.querySelector('.lb-caption').textContent = a.dataset.caption || '';
-      lb.showModal();
-    }));
+    const links = [...document.querySelectorAll('[data-full]')];
+    const img = lb.querySelector('img');
+    let at = 0;
+    const show = (i) => {
+      at = (i + links.length) % links.length;
+      const a = links[at];
+      img.src = a.dataset.full;
+      img.alt = a.querySelector('img').alt;
+      lb.querySelector('.lb-caption').textContent = `${a.dataset.caption || ''}  ·  ${at + 1} of ${links.length}`;
+      new Image().src = links[(at + 1) % links.length].dataset.full;
+    };
+    lb.classList.toggle('single', links.length < 2);
+    links.forEach((a, i) => a.addEventListener('click', (e) => { e.preventDefault(); show(i); lb.showModal(); }));
+    document.querySelectorAll('[data-open-gallery]').forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); show(0); lb.showModal(); }));
+    lb.querySelector('.prev').addEventListener('click', () => show(at - 1));
+    lb.querySelector('.next').addEventListener('click', () => show(at + 1));
+    lb.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') show(at - 1);
+      if (e.key === 'ArrowRight') show(at + 1);
+    });
+    let x0 = null;
+    lb.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 40) show(at + (dx < 0 ? 1 : -1));
+    });
     lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
   </script>
 </body>

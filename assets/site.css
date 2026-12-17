@@ -80,3 +80,18 @@ dialog img { max-width: 94vw; max-height: 86vh; display: block; border-radius: 8
   .hero { min-height: 78vh; }
   .idt, .how { padding: 1.4rem; }
 }
+
+.gallery img { object-position: center 30%; }
+.photos-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.photos-head .btn { font-size: .9rem; }
+dialog { overflow: visible; }
+.nav {
+  position: fixed; top: 50%; transform: translateY(-50%); width: 3rem; height: 3rem; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.35); background: rgba(13,20,36,.6); color: #fff; font-size: 2rem; line-height: 1; cursor: pointer;
+}
+.nav.prev { left: 1.2rem; }
+.nav.next { right: 1.2rem; }
+.nav:hover { background: rgba(243,178,91,.85); color: var(--night); }
+dialog.single .nav { display: none; }
+.close { position: fixed; top: 1rem; right: 1.2rem; }
+@media (max-width: 600px) { .nav { width: 2.4rem; height: 2.4rem; font-size: 1.6rem; } .nav.prev { left: .4rem; } .nav.next { right: .4rem; } }
