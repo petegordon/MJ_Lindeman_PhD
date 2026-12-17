@@ -17,6 +17,14 @@ layout: default
 </header>
 
 <main>
+  {% for n in site.data.announcements %}
+  <aside class="announce" data-until="{{ n.until }}" aria-label="{{ n.title }}">
+    <p class="eyebrow">Announcement</p>
+    <h2>{{ n.title }}</h2>
+    <p class="when">{{ n.when }}</p>
+    <p class="where"><a href="{{ n.map }}" rel="noopener">{{ n.where }}</a></p>
+  </aside>
+  {% endfor %}
   <section id="idt" class="idt">
     <p class="eyebrow">Coming soon</p>
     <h2>Interval Dynamics Theory <span class="abbr">(IDT)</span></h2>

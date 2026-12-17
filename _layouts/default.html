@@ -28,6 +28,7 @@
     <p class="lb-caption"></p>
   </dialog>
   <script>
+    document.querySelectorAll('[data-until]').forEach((n) => { if (Date.now() > Date.parse(n.dataset.until)) n.remove(); });
     const lb = document.getElementById('lightbox');
     const allLinks = [...document.querySelectorAll('[data-full]')];
     let links = allLinks;

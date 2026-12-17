@@ -1,0 +1,8 @@
+# Temporary notices shown at the top of the page.
+# Each one hides itself after `until` (end of that day, US Eastern). Delete the entry when it's no longer needed.
+- id: memorial-2026-12-23
+  until: "2026-12-23T23:59:59-05:00"
+  title: "Memorial celebration service"
+  when: "Wednesday, December 23 · 3:00 pm ET"
+  where: "Moreland Funeral Home, Westerville, Ohio"
+  map: "https://www.google.com/maps/search/?api=1&query=Moreland+Funeral+Home+Westerville+Ohio"
