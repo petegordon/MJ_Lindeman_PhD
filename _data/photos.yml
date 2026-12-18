@@ -45,7 +45,7 @@
   alt: "MJ in a purple and teal floral blouse standing with Nanny outside a brick house, with Easter baskets on the porch behind them."
   caption: "Two grandmothers at Easter"
 - id: family-christmas-eve
-  file: family-christmas-eve.HEIC
+  file: family-christmas-eve.jpg
   tags: [family]
   alt: "Family selfie at Christmas Eve."
   caption: "Christmas Eve with family"
@@ -65,47 +65,47 @@
   alt: "Selfie with Rachel during apple picking."
   caption: "Selfie from apple picking"
 - id: grandchild-graduation
-  file: grandchild-graduation.HEIC
+  file: grandchild-graduation.jpg
   tags: [grandchildren]
   alt: "Celebrating Rachel's high school graduation."
   caption: "Graduation photo"
 - id: grandchild-portrait-thanksgiving
-  file: grandchild-portrait-thanksgiving.heic
+  file: grandchild-portrait-thanksgiving.jpg
   tags: [grandchildren]
   alt: "Smiling with Rachel on Thanksgiving."
   caption: "Hugs on Thanksgiving"
 - id: grandchild-portrait
-  file: grandchild-portrait.JPG
+  file: grandchild-portrait.jpg
   tags: [grandchildren]
   alt: "Posed and smiling in a black patterned scarf and white cable knit sweater with Rachel."
   caption: "Portrait with grandchild"
 - id: grandchildren-living-room
-  file: grandchildren-living-room.heic
+  file: grandchildren-living-room.jpg
   tags: [grandchildren]
   alt: "Smiling with her grandchildren in the living room after Thanksgiving."
   caption: "Smiling with her grandchildren"
 - id: grandparents-grandchildren-thanksgiving
-  file: grandparents-grandchildren-thanksgiving.JPG
+  file: grandparents-grandchildren-thanksgiving.jpg
   tags: [grandchildren,family]
   alt: "Portrait of grandparents and grandchildren on Thanksgiving."
-  caption: "Grandparents and grandchilren on Thanksgving"
+  caption: "Grandparents and grandchildren on Thanksgiving"
 - id: laughing-with-family
-  file: laughing-with-family.JPG
+  file: laughing-with-family.jpg
   tags: [grandchildren,family]
   alt: "Portrait of grandparents and grandchildren on Thanksgiving laughing."
   caption: "Laughing with family"
 - id: linkedin-headshot
-  file: linkedin-headshot.HEIC
+  file: linkedin-headshot.jpg
   tags: [MJ]
   alt: "MJ in a light purple collared shirt and black blazer."
   caption: "Headshot"
 - id: napping-thanksgiving
-  file: napping-thanksgiving.JPG
+  file: napping-thanksgiving.jpg
   tags: [grandchildren]
   alt: "Napping on the couch with her grandchildren on Thanksgiving."
   caption: "Napping with her grandchildren"
 - id: thanksgiving-dinner
-  file: thanksgiving-dinner.heic
+  file: thanksgiving-dinner.jpg
   tags: [family]
   alt: "Thanksgiving dinner with family"
   caption: "Thanksgiving dinner"
