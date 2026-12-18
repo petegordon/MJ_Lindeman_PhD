@@ -23,7 +23,7 @@ Add `photo: columbus-skyline-night` (an `id` from `_data/photos.yml`) if your no
 
 ## Adding a photo
 
-1. Put the photo in `images/` and a copy about 800 pixels wide, with the same name, in `images/thumbs/`.
+1. Save the photo as a **.jpg** (iPhone HEIC photos don't show in most browsers: export or share them as JPG first). Name it with lowercase letters, numbers and dashes, like `apple-picking-2024.jpg`. Put it in `images/` and a copy about 800 pixels wide, with exactly the same name, in `images/thumbs/`.
 2. Add an entry to `_data/photos.yml` with an `id`, the `file` name, `alt` text describing the photo, a short `caption`, and optional `tags` such as `[grandchildren]` or `[grandmothers]` (each tag becomes a filter button).
 3. Only share photos that are yours to share, and that everyone in them is happy to have online. Remove location data first (most phones add it).
 

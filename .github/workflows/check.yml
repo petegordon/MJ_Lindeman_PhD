@@ -17,6 +17,8 @@ jobs:
           node-version: 20
       - name: Check comment files
         run: node scripts/check-comments.mjs
+      - name: Check photos (names, formats, no location data)
+        run: node scripts/check-photos.mjs
       - name: Pull requests from forks may only add comments and photos
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository
         run: |
