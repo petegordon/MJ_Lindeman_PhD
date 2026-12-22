@@ -8,3 +8,6 @@
   map: "https://www.google.com/maps/search/?api=1&query=Moreland+Funeral+Home+Westerville+Ohio"
   details: "https://morelandfuneralhome.com/obituary/martha-mj-lindeman-phd/"
   details_label: "Service details and obituary"
+  remote: "Join remotely in the GDG Columbus Discord, Lounge voice/video channel"
+  remote_link: "https://discord.gg/RKQ2jFrHX"
+  remote_label: "Join on Discord"

@@ -23,7 +23,8 @@ layout: default
     <h2>{{ n.title }}</h2>
     <p class="when">{{ n.when }}</p>
     <p class="where"><a href="{{ n.map }}" rel="noopener">{{ n.where }}</a></p>
-    {% if n.details %}<p class="details"><a class="btn" href="{{ n.details }}" rel="noopener">{{ n.details_label | default: "Details" }}</a></p>{% endif %}
+    {% if n.remote %}<p class="remote">{{ n.remote }}</p>{% endif %}
+    {% if n.details or n.remote_link %}<p class="details">{% if n.details %}<a class="btn" href="{{ n.details }}" rel="noopener">{{ n.details_label | default: "Details" }}</a>{% endif %}{% if n.remote_link %} <a class="btn ghost" href="{{ n.remote_link }}" rel="noopener">{{ n.remote_label | default: "Join remotely" }}</a>{% endif %}</p>{% endif %}
   </aside>
   {% endfor %}
   <section id="idt" class="idt">
