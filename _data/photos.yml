@@ -110,3 +110,18 @@
   alt: "Thanksgiving dinner with family"
   caption: "Thanksgiving dinner"
 
+- id: model-of-thinking-talk
+  file: model-of-thinking-talk.jpg
+  tags: [teaching]
+  alt: "MJ seated at a laptop beside a projected slide titled 'Let's build a model of thinking!', comparing a spreadsheet, neuro-symbolic AI and a human, while a co-presenter speaks into a microphone."
+  caption: "Let's build a model of thinking"
+- id: holiday-table-smile
+  file: holiday-table-smile.jpg
+  tags: [MJ]
+  alt: "MJ beaming at a dining table set with a platter of melon, carrots and celery, tinsel and wine glasses on the shelf behind her."
+  caption: "A big smile at the holiday table"
+- id: whiteboard-synthesis
+  file: whiteboard-synthesis.jpg
+  tags: [MJ, teaching]
+  alt: "MJ smiling at a curved whiteboard covered in her notes on analysis and synthesis (fundamental, conceptual, logical, physical), with the Columbus skyline through the windows."
+  caption: "Analysis and synthesis at the whiteboard"
